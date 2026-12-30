@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plant Growth Deficiency Detection Simulator</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo" aria-hidden="true">🌱</div>
+    <h1>Plant Growth Deficiency Detection Simulator</h1>
+    <p>Lower a nutrient and see how the plant reacts.</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Controls</h2>
+      <label for="days">Plant age: <b id="daysValue">30</b> days</label>
+      <input type="range" id="days" min="5" max="60" value="30">
+      <h3>Nutrient levels</h3>
+      <div id="sliders"></div>
+      <button id="resetBtn">Reset to healthy</button>
+    </section>
+
+    <section class="card plant-card">
+      <h2>Your plant</h2>
+      <svg id="plant" viewBox="0 0 300 360" role="img" aria-label="Drawing of the plant"></svg>
+      <p class="health">Health: <b id="healthText">100%</b></p>
+      <div class="bar"><div id="healthBar"></div></div>
+    </section>
+
+    <section class="card wide">
+      <h2>Detection report</h2>
+      <div id="report" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer>This is a learning model. Real plants need soil or leaf testing to confirm a problem.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
